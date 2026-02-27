@@ -1,0 +1,8 @@
+body {
+  font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.6;
+  color: #e6edf7;
+  background: #111826;
+}
+h1, h2, h3, h4 { color: #e6edf7; }
+a { color: #58a6ff; }

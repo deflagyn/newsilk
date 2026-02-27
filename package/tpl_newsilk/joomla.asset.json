@@ -1,0 +1,28 @@
+{
+  "$schema": "https://developer.joomla.org/schemas/json-schema/web_assets.json",
+  "name": "tpl_newsilk",
+  "version": "1.0.1",
+  "assets": [
+    {
+      "name": "tpl_newsilk.template",
+      "type": "style",
+      "uri": "css/template.css"
+    },
+    {
+      "name": "tpl_newsilk.menu",
+      "type": "script",
+      "uri": "js/menu.js",
+      "attributes": {
+        "defer": true
+      }
+    },
+    {
+      "name": "tpl_newsilk.core",
+      "type": "script",
+      "uri": "js/template.js",
+      "attributes": {
+        "defer": true
+      }
+    }
+  ]
+}

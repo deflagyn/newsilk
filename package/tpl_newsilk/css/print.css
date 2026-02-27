@@ -1,0 +1,3 @@
+body { background: #fff; color: #111; font-family: Arial, sans-serif; }
+a { color: #111; text-decoration: underline; }
+.site-header, .site-footer, .menu-toggle, .mobile-menu, .menu-backdrop { display: none !important; }
