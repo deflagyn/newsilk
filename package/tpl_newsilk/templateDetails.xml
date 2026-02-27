@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="template" client="site" method="upgrade">
+  <name>tpl_newsilk</name>
+  <version>1.0.1</version>
+  <creationDate>2026-02-27</creationDate>
+  <author>New Silk Road</author>
+  <authorEmail>support@newsilk.local</authorEmail>
+  <authorUrl>https://example.com</authorUrl>
+  <copyright>(C) 2026 New Silk Road</copyright>
+  <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+  <description>TPL_NEWSILK_XML_DESCRIPTION</description>
+  <inheritable>0</inheritable>
+
+  <files>
+    <filename>index.php</filename>
+    <filename>component.php</filename>
+    <filename>error.php</filename>
+    <filename>offline.php</filename>
+    <filename>joomla.asset.json</filename>
+    <filename>README.md</filename>
+    <filename>routes.json</filename>
+    <folder>css</folder>
+    <folder>js</folder>
+    <folder>images</folder>
+    <folder>html</folder>
+  </files>
+
+  <languages folder="language">
+    <language tag="en-GB">en-GB/en-GB.tpl_newsilk.ini</language>
+    <language tag="en-GB">en-GB/en-GB.tpl_newsilk.sys.ini</language>
+    <language tag="ru-RU">ru-RU/ru-RU.tpl_newsilk.ini</language>
+    <language tag="ru-RU">ru-RU/ru-RU.tpl_newsilk.sys.ini</language>
+  </languages>
+
+  <positions>
+    <position>top-strip-left</position>
+    <position>top-strip-right</position>
+    <position>menu</position>
+    <position>language-switcher</position>
+    <position>hero</position>
+    <position>top-a</position>
+    <position>top-b</position>
+    <position>sidebar-left</position>
+    <position>sidebar-right</position>
+    <position>content-top</position>
+    <position>content-bottom</position>
+    <position>footer-a</position>
+    <position>footer-b</position>
+    <position>footer-c</position>
+    <position>debug</position>
+  </positions>
+
+  <config>
+    <fields name="params">
+      <fieldset name="branding" label="TPL_NEWSILK_FIELDSET_BRANDING">
+        <field name="brand_name" type="text" default="NEW SILK ROAD" label="TPL_NEWSILK_BRAND_NAME_LABEL" />
+        <field name="brand_accent" type="text" default="BRICS+" label="TPL_NEWSILK_BRAND_ACCENT_LABEL" />
+      </fieldset>
+
+      <fieldset name="layout" label="TPL_NEWSILK_FIELDSET_LAYOUT">
+        <field name="container_width" type="list" default="1160" label="TPL_NEWSILK_CONTAINER_WIDTH_LABEL">
+          <option value="1080">1080px</option>
+          <option value="1160">1160px</option>
+          <option value="1280">1280px</option>
+        </field>
+        <field name="sticky_header" type="radio" default="1" label="TPL_NEWSILK_STICKY_HEADER_LABEL" class="btn-group btn-group-yesno">
+          <option value="1">JYES</option>
+          <option value="0">JNO</option>
+        </field>
+        <field name="enable_globe" type="radio" default="1" label="TPL_NEWSILK_ENABLE_GLOBE_LABEL" class="btn-group btn-group-yesno">
+          <option value="1">JYES</option>
+          <option value="0">JNO</option>
+        </field>
+      </fieldset>
+
+      <fieldset name="seo" label="TPL_NEWSILK_FIELDSET_SEO">
+        <field name="org_name" type="text" default="New Silk Road" label="TPL_NEWSILK_ORG_NAME_LABEL" />
+        <field name="org_url" type="url" default="https://example.com" label="TPL_NEWSILK_ORG_URL_LABEL" />
+      </fieldset>
+    </fields>
+  </config>
+</extension>
